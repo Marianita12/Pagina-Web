@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tienda Fake - Proyecto Final</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+<h1>Tienda De Mariana</h1>
+<div class="header-controls">
+<button id="btn-open-login">Iniciar sesión</button>
+<div id="carrito-resumen">
+<span id="carrito-count">0</span> artículos • <span id="carrito-total">$0.00</span>
+</div>
+</div>
+</header>
+<main>
+<!-- Contenedor donde se cargan los productos dinámicamente -->
+<section id="catalogo" aria-label="Catálogo de productos">
+<h2>Catálogo</h2>
+<div id="catalogo-productos" class="grid"></div>
+</section>
+<!-- Contenedor para el carrito -->
+<aside id="carrito" aria-label="Carrito de compras">
+<h2>Carrito</h2>
+<div id="carrito-items"></div>
+<div class="carrito-footer">
+<div>Total: <strong id="carrito-total-footer">$0.00</strong></div>
+<button id="vaciar-carrito">Vaciar carrito</button>
+</div>
+</aside>
+</main>
+<!-- Modal simple para login -->
+<div id="modal-login" class="modal hidden" role="dialog" aria-modal="true">
+<div class="modal-content">
+<button class="close-modal" id="close-login">&times;</button>
+<h3>Iniciar sesión (API pública)</h3>
+<form id="login-form">
+<label>
+
+          Usuario
+<input type="text" id="login-user" required />
+</label>
+<label>
+
+          Contraseña
+<input type="password" id="login-pass" required />
+</label>
+<button type="submit">Entrar</button>
+</form>
+<div id="login-result"></div>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+ 
