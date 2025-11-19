@@ -1,37 +1,25 @@
-/* Estilo limpio y simple - usa flexbox / grid como piden */
+
 
 * { box-sizing: border-box; font-family: Arial, sans-serif; }
-
 body { margin: 0; padding: 0; background: #f5f5f7; color: #111; }
-
 header {
 
   display:flex;
-
   justify-content:space-between;
-
   align-items:center;
-
   padding: 16px;
-
   background: white;
-
   border-bottom: 1px solid #e0e0e0;
 
 }
 
 header h1 { margin:0; font-size:18px; }
-
 .header-controls { display:flex; gap:12px; align-items:center; }
-
 main {
 
   display: grid;
-
   grid-template-columns: 1fr 320px;
-
   gap: 20px;
-
   padding: 20px;
 
 }
@@ -39,69 +27,44 @@ main {
 /* Catálogo - tarjetas en grid */
 
 #catalogo-productos.grid {
-
   display: grid;
-
   grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
-
   gap: 16px;
 
 }
 
 /* Tarjeta de producto */
-
 .product-card {
-
   background: white;
-
   border-radius: 8px;
-
   padding: 12px;
-
   box-shadow: 0 1px 3px rgba(0,0,0,0.06);
-
   display:flex;
-
   flex-direction:column;
-
   gap: 8px;
 
 }
 
 .product-card img {
-
   width:100%;
-
   height:160px;
-
   object-fit:contain;
-
   background: #fafafa;
-
   border-radius:4px;
 
 }
 
 .product-card h3 { margin:0; font-size:14px; }
-
 .product-card p { margin:0; font-size:13px; color:#444; }
-
 .product-card .precio { font-weight:700; }
-
 .product-card button {
 
   margin-top:auto;
-
   padding:8px;
-
   border:none;
-
   background:#1f8ef1;
-
   color:white;
-
   border-radius:6px;
-
   cursor:pointer;
 
 }
@@ -109,15 +72,10 @@ main {
 /* Carrito */
 
 #carrito {
-
   background:white;
-
   padding:12px;
-
   border-radius:8px;
-
   height: fit-content;
-
   box-shadow: 0 1px 3px rgba(0,0,0,0.06);
 
 }
@@ -125,40 +83,27 @@ main {
 .carrito-item {
 
   display:flex;
-
   gap:8px;
-
   align-items:center;
-
-  padding:8px 0;
-
+  padding:8px 0
   border-bottom:1px solid #efefef;
 
 }
 
 .carrito-item img { width:48px; height:48px; object-fit:contain; }
-
 .carrito-item .meta { flex:1; }
-
 .carrito-item .meta p { margin:0; font-size:13px; }
-
 .carrito-item .controls { display:flex; gap:6px; align-items:center; }
-
 .carrito-footer { display:flex; justify-content:space-between; align-items:center; margin-top:12px; }
 
 /* Modal login */
 
 .modal { position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background: rgba(0,0,0,0.4); }
-
 .hidden { display:none; }
-
 .modal-content { background:white; padding:20px; border-radius:8px; width:320px; position:relative; }
-
 .close-modal { position:absolute; right:8px; top:8px; background:none; border:none; font-size:20px; cursor:pointer; }
-
 label { display:block; margin-bottom:8px; font-size:13px; }
-
 input { width:100%; padding:8px; margin-top:4px; border:1px solid #ddd; border-radius:6px; }
-
 #login-result { margin-top:10px; font-size:13px; color:#444; }
+
  
